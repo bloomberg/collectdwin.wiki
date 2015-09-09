@@ -5,8 +5,11 @@ The WriteHttp plugin is a write plugin that publishes metrics to the configured 
 ```xml
 <WriteHttp>
   <Nodes>
-    <Node Name="example" Url="http://localhost:9223/collectd" Timeout="10000" BatchSize="25" MaxIdleTime="600000">
+    <Node Name="example-node-1" Url="http://mydevhost-1:9223/collectd" Timeout="10000" BatchSize="25" MaxIdleTime="600000">
       <Proxy Enable="false" Url="" />
+    </Node>
+    <Node Name="example-node-2" Url="http://mydevhost-2:9223/collectd" Timeout="10000" BatchSize="25" MaxIdleTime="600000">
+      <Proxy Enable="true" Url="http://mydevproxy.abc.com:80" />
     </Node>
   </Nodes>
 </WriteHttp>
