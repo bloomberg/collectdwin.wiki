@@ -17,7 +17,7 @@ The WriteHttp plugin is a write plugin that publishes metrics to the configured 
 ### Properties
 Name |Description
 ----|------------
-Name |Name of the HTTP publisher
+Name |Name of the site that one is publishing to.
 Url |URL to which the metrics are published
 Timeout |The maximum time in milliseconds given for HTTP POST operations to complete. When this limit is reached, the POST operation will be aborted, and all the data in the current POST request will be lost. 
 BatchSize | The name of the "virtual host" (or vhost) that specifies the namespace for entities (exchanges and queues) referred to by the protocol. Virtual hosts provide a way to segregate applications using the same message broker instance.
