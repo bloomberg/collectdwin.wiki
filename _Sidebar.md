@@ -16,5 +16,6 @@
   * [Windows Performance Counter plugin](Windows-Performance-Counter-plugin#windows-performance-counter-plugin)
   * [StatsD plugin](StatsD-plugin#statsd-plugin)
 * [Write Plugins](Plugins#write_plugins) 
-  * [AMQP plugin](AMQP-plugin#amqp-plugin) 
+  * [AMQP plugin](AMQP-plugin#amqp-plugin)
+  * [WriteHttp plugin](WriteHttp-plugin#writehttp-plugin)
   * [Console plugin](console-plugin#console-plugin)
