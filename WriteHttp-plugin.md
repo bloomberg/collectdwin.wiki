@@ -20,7 +20,7 @@ Name |Description
 Name |Name of the site that one is publishing to.
 Url |URL to which the metrics are published
 Timeout |The maximum time in milliseconds given for HTTP POST operations to complete. When this limit is reached, the POST operation will be aborted, and all the data in the current POST request will be lost. 
-BatchSize | The name of the "virtual host" (or vhost) that specifies the namespace for entities (exchanges and queues) referred to by the protocol. Virtual hosts provide a way to segregate applications using the same message broker instance.
+BatchSize | Number of metrics per HTTP POST request.
 MaxIdleTime| The maximum idle time in milliseconds for the TCP connection. If the TCP connection is idle for longer than this configured value, TCP connection will be closed.
 Proxy Enable| true to set HTTP proxy, false to not explicitly set HTTP proxy
 Proxy Url | If Proxy is enabled via above configuration, this Url will be set as HTTP proxy.  This is only required if Proxy Enable is set to true.
