@@ -4,4 +4,5 @@
 
 ### Write Plugins
 * [AMQP plugin](AMQP-plugin)
+* [WriteHttp plugin](WriteHttp-plugin)
 * [Console plugin](console-plugin)
