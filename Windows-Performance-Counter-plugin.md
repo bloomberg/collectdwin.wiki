@@ -8,6 +8,7 @@ Collectd (Unix version) has some meta data (plugin name, plugin instance, type, 
 ### Configuration
 ```xml
 <WindowsPerformanceCounter>
+   <ReloadConfiguration Enable="true" Interval="900" />
    <Counters>
       <Counter Category="Processor" Name="% Idle Time" Instance="_Total" CollectdPlugin="aggregation" CollectdPluginInstance="cpu-average" CollectdType="cpu" CollectdTypeInstance="idle" />
       <Counter Category="LogicalDisk" Name="% Free Space" Instance="*" CollectdPlugin="df" CollectdType="percent_bytes" CollectdTypeInstance="free" />
@@ -19,10 +20,12 @@ Collectd (Unix version) has some meta data (plugin name, plugin instance, type, 
 ### Properties
 Name|Description
 -------------|------------
-Category | The name of the performance counter category (performance object) with which this performance counter is associated.
-Name | Comma separated performance counter names
-Instance | Some performance counters have multiple instances, for example category "LogicalDisk" has an instance for every file system. Either an instance name can be provided or "*" for all instances
-CollectdPlugin | Collectd plugin name 
-CollectdPluginInstance | Collectd plugin instance name. For multi-instance performance counter, if above "Instance" field is "*", then this field will be copied over from actual "Instance" value
-CollectdType | Collectd type name, this field should be already defined in [types.db](../blob/master/src/CollectdWinService/TypesDB.cs)
-CollectdTypeInstance | Collectd type instance
+ReloadConfiguration Enable | true to re-load WindowsPerformanceCounter configuration and thus re-evaluate any new counter instances that might have been added since startup or last configuration reload.
+ReloadConfiguration Interval | Interval controls how often WindowsPerformanceCounter configuration is reloaded. Interval is defined as number of seconds, the default is 900 seconds. This interval is used only if ReloadConfiguration is enabled.
+Counter Category | The name of the performance counter category (performance object) with which this performance counter is associated.
+Counter Name | Comma separated performance counter names
+Counter Instance | Some performance counters have multiple instances, for example category "LogicalDisk" has an instance for every file system. Either an instance name can be provided or "*" for all instances
+Counter CollectdPlugin | Collectd plugin name 
+Counter CollectdPluginInstance | Collectd plugin instance name. For multi-instance performance counter, if above "Instance" field is "*", then this field will be copied over from actual "Instance" value
+Counter CollectdType | Collectd type name, this field should be already defined in [types.db](../blob/master/src/CollectdWinService/TypesDB.cs)
+Counter CollectdTypeInstance | Collectd type instance
