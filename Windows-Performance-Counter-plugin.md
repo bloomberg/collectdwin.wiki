@@ -20,7 +20,7 @@ Collectd (Unix version) has some meta data (plugin name, plugin instance, type, 
 ### Properties
 Name|Description
 -------------|------------
-ReloadConfiguration Enable | true to re-load WindowsPerformanceCounter configuration and thus re-evaluate any new counter instances that might have been added since startup or last configuration reload.
+ReloadConfiguration Enable | Set to true to reload WindowsPerformanceCounter configuration and thus re-evaluate any new counter instances that might have been added since startup or last configuration reload.
 ReloadConfiguration Interval | Interval controls how often WindowsPerformanceCounter configuration is reloaded. Interval is defined as number of seconds, the default is 900 seconds. This interval is used only if ReloadConfiguration is enabled.
 Counter Category | The name of the performance counter category (performance object) with which this performance counter is associated.
 Counter Name | Comma separated performance counter names
