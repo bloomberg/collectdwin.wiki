@@ -7,7 +7,7 @@ Download the latest version of CollectdWin MSI installer from [releases](../rele
 Make sure you have privileges to install software on your machine. Run the MSI installer that you downloaded from the previous step. This will install and start the service. 
 
 ## Configure
-Configuration for CollectdWin is done via app.config. The default location of this file is **C:\Program Files\CollectdWin\CollectdWinService.exe.config**. Whenever this config file is updated, make sure to stop and start the CollectdWin service, so that the new configuration settings are applied.
+Configuration for CollectdWin is done via app.config. The default location of this file is **C:\Program Files\Bloomberg LP\CollectdWin\CollectdWinService.exe.config**. Whenever this config file is updated, make sure to stop and start the CollectdWin service, so that the new configuration settings are applied.
 
 All the configuration elements for CollectdWin should be within _CollectdWinConfig_ section
 
