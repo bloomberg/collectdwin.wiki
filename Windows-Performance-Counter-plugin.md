@@ -20,11 +20,13 @@ Collectd (Unix version) has some meta data (plugin name, plugin instance, type, 
 ### Properties
 Name|Description
 -------------|------------
-ReloadConfiguration Enable | Set to true to reload WindowsPerformanceCounter configuration and thus re-evaluate any new counter instances that might have been added since startup or last configuration reload.
-ReloadConfiguration Interval | Interval controls how often WindowsPerformanceCounter configuration is reloaded. Interval is defined as number of seconds, the default is 900 seconds. This interval is used only if ReloadConfiguration is enabled.
+RefreshInstancesConfiguration Enable | Set to true to refresh WindowsPerformanceCounter instances and thus re-evaluate any new counter instances that might have been added since startup or last configuration load. It works when Instance="*".
+RefreshInstancesConfiguration Interval | Interval controls how often WindowsPerformanceCounter instances are reloaded. Interval is defined as number of seconds, the default is 900 seconds. This interval is used only if RefreshInstancesConfiguration is enabled.
 Counter Category | The name of the performance counter category (performance object) with which this performance counter is associated.
 Counter Name | Comma separated performance counter names
 Counter Instance | Some performance counters have multiple instances, for example category "LogicalDisk" has an instance for every file system. Either an instance name can be provided or "*" for all instances
+Counter Transformer | No need to use this attribute if the metric value is directly coming from WindowsPerformanceCounter. Use it when you want to do transformation of the values returned by WindowsPerformanceCounter. The following Transformers are implemented for now: MegaBytesToBytes, PercentageToRemainingPercentage, MemoryAvailableBytesToUsedPercentage, CountInstances, Average.
+Counter TransformerParameters | No need to use this attribute if Transformer is not defined or Transformer does not need parameters. Currently only "Average" Transformer needs parameters. It's defined like "60,300,900" that are the seconds used for generating the average values.
 Counter CollectdPlugin | Collectd plugin name 
 Counter CollectdPluginInstance | Collectd plugin instance name. For multi-instance performance counter, if above "Instance" field is "*", then this field will be copied over from actual "Instance" value
 Counter CollectdType | Collectd type name, this field should be already defined in [types.db](../blob/master/src/CollectdWinService/TypesDB.cs)
