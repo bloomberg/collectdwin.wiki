@@ -33,11 +33,11 @@ Counter CollectdType | Collectd type name, this field should be already defined 
 Counter CollectdTypeInstance | Collectd type instance
 
 ### Avaiable Transformers and its Parameters
-Transformer|Parameters
--------------|------------
-MegaBytesToBytes | N/A
-PercentageToRemainingPercentage | N/A
-MemoryAvailableBytesToUsedPercentage | N/A
-Average | Average Intervals in seconds. e.g. "60, 300, 900"
-CountInstances | N/A
-CountProcessesAndThreads | N/A
+Transformer|Description|Parameters
+-------------|------------|------------
+MegaBytesToBytes | Convert megabytes to bytes | N/A
+PercentageToRemainingPercentage | Convert percentage to its opposite percentage (100 - percentage) | N/A
+MemoryAvailableBytesToUsedPercentage | Convert available memory in bytes to used memory in percentage | N/A
+Average | Average the metric in intervals in seconds | Average Intervals in seconds. e.g. "60, 300, 900"
+CountInstances | Count the number of instances of the performance counter | N/A
+CountProcessesAndThreads | Get the total number of processes and threads | N/A
