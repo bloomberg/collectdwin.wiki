@@ -32,7 +32,7 @@ Counter CollectdPluginInstance | Collectd plugin instance name. For multi-instan
 Counter CollectdType | Collectd type name, this field should be already defined in [types.db](../blob/master/src/CollectdWinService/TypesDB.cs)
 Counter CollectdTypeInstance | Collectd type instance
 
-### Avaiable Transformers and its Parameters
+### Available Transformers and its Parameters
 Transformer|Description|Parameters
 -------------|------------|------------
 MegaBytesToBytes | Convert megabytes to bytes | N/A
