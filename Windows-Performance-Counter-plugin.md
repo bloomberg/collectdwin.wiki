@@ -25,8 +25,8 @@ RefreshInstancesConfiguration Interval | Interval controls how often WindowsPerf
 Counter Category | The name of the performance counter category (performance object) with which this performance counter is associated.
 Counter Name | Comma separated performance counter names
 Counter Instance | Some performance counters have multiple instances, for example category "LogicalDisk" has an instance for every file system. Either an instance name can be provided or "*" for all instances
-Counter Transformer | No need to use this attribute if the metric value is directly coming from WindowsPerformanceCounter. Use it when you want to do transformation of the values returned by WindowsPerformanceCounter. See [Available Transformers and its Parameters](Windows-Performance-Counter-plugin#avaiable-transformers-and-its-parameters).
-Counter TransformerParameters | No need to use this attribute if Transformer is not defined or Transformer does not need parameters. See [Available Transformers and its Parameters](Windows-Performance-Counter-plugin#avaiable-transformers-and-its-parameters).
+Counter Transformer | No need to use this attribute if the metric value is directly coming from WindowsPerformanceCounter. Use it when you want to do transformation of the values returned by WindowsPerformanceCounter. See [Available Transformers and its Parameters](Windows-Performance-Counter-plugin#available-transformers-and-its-parameters) for details.
+Counter TransformerParameters | No need to use this attribute if Transformer is not defined or Transformer does not need parameters. See [Available Transformers and its Parameters](Windows-Performance-Counter-plugin#available-transformers-and-its-parameters) for details.
 Counter CollectdPlugin | Collectd plugin name 
 Counter CollectdPluginInstance | Collectd plugin instance name. For multi-instance performance counter, if above "Instance" field is "*", then this field will be copied over from actual "Instance" value
 Counter CollectdType | Collectd type name, this field should be already defined in [types.db](../blob/master/src/CollectdWinService/TypesDB.cs)
