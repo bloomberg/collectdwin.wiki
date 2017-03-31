@@ -32,12 +32,12 @@ Timeout|If a metric was not updated within Timeout seconds, then it is considere
 Plugin Registry contains the list of plugins with the class that has the plugin implementation. Plugins can be enabled or disabled individually. Each plugin might need it's own configuration, refer [plugins](../wiki/plugins) page to configure each plugin.
 
 ```xml
-<PluginRegistry>
+<Plugins>
    <Plugin Name="Statsd" Class="BloombergFLP.CollectdWin.StatsdPlugin" Enable="true" />
    <Plugin Name="WindowsPerformanceCounter" Class="BloombergFLP.CollectdWin.WindowsPerformanceCounterPlugin" Enable="true" />
    <Plugin Name="Amqp" Class="BloombergFLP.CollectdWin.AmqpPlugin" Enable="false" />
    <Plugin Name="Console" Class="BloombergFLP.CollectdWin.ConsolePlugin" Enable="true" />
-</PluginRegistry>
+</Plugins>
 ```
 ### Logging
 CollectdWin uses [NLog](http://nlog-project.org/) for logging. Refer to the [NLog](http://nlog-project.org/) documentation for more info. There are 6 log levels (Trace, Debug, Info, Warn, Error and Fatal). The default configuration for nlog has defined the following:
