@@ -27,6 +27,7 @@ Name|Description
 Interval|Interval controls how often metrics are collected. Interval is defined as number of seconds, the default is 30 seconds.
 StoreRates|Determines whether or not COUNTER, DERIVE and ABSOLUTE data sources are converted to a rate (i.e. a GAUGE value). If set to false (the default), no conversion is performed. Otherwise the conversion is performed using the internal value cache.
 Timeout|If a metric was not updated within Timeout seconds, then it is considered missing and it is removed from the internal cache, default is 120 seconds.
+HostName|(Optional) Specifies the server's HostName. If set, it will be used in plugins.
 
 ### Plugin Registry
 Plugin Registry contains the list of plugins with the class that has the plugin implementation. Plugins can be enabled or disabled individually. Each plugin might need it's own configuration, refer [plugins](../wiki/plugins) page to configure each plugin.
